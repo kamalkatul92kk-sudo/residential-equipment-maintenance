@@ -98,7 +98,7 @@ Details: [examples/WORKED-EXAMPLE.md](examples/WORKED-EXAMPLE.md).
 - Some manufacturer sites block scripted downloads (Whirlpool returned 403). The agent should try a browser or the brand's support page.
 - Without an install date, repeating tasks start at the schedule window's start and are marked that way. Multi-year tasks (e.g. anode after 3 years) get no date until the install date is known.
 - Residential equipment only. Not professional, safety or engineering advice. Always follow your unit's manual and labels.
-- Manufacturer manuals belong to their manufacturers. This repository cites and summarizes them and includes no copies.
+- **Third-party materials:** manufacturer manuals cited in this repository belong to their manufacturers and are not included. Brand names identify equipment only.
 
 ## Disclosure
 
