@@ -1,0 +1,2 @@
+equipment_id,property,equipment_type,brand,model,task,interval_text,schedule_rule,anchor_date,who,source_tier,model_match,doc_number,page,source_url,date_checked,evidence,notes
+WH-1,Home,Gas tank water heater,Example Brand,EXAMPLE-MODEL,Drain and flush tank,Every 6 months (manual wording),every:6m,,DIY-OK,oem-manufacturer,series,DOC-000 Rev A,19,https://example.com/manual.pdf,2026-12-07,"Short paraphrase or brief quote of the sentence that sets the interval",

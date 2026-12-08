@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kamalkatul92kk-sudo/residential-equipment-maintenance",
+  "title": "Residential Equipment Maintenance: Schedule Builder",
+  "description": "Read-only: turns cited home-equipment maintenance tasks into a dated schedule (CSV, .ics, report).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/kamalkatul92kk-sudo/residential-equipment-maintenance",
+    "source": "github",
+    "subfolder": "mcp-server"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/kamalkatul92kk-sudo/residential-equipment-maintenance/releases/download/v1.0.0/residential-equipment-maintenance-mcp.mcpb",
+      "fileSha256": "63dfcdabc84ffeaa1d055749a32f1678af5736c2cd69953e3815032d5fff0f37",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

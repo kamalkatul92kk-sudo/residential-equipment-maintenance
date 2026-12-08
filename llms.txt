@@ -1,0 +1,29 @@
+# Residential Equipment Maintenance (OEM-Cited)
+
+> Open-source AI agent skill (SKILL.md format) and read-only MCP server from ProGoals (Texas). License: MIT. Input: a residential appliance or home-system make and model. Output: a maintenance schedule where each task has the manufacturer's interval, a DIY-OK or Licensed pro tag, and citations (document number, printed page, URL, date checked), plus a CSV and an .ics calendar file.
+
+Use it when a homeowner, renter or small landlord asks what maintenance their water heater, furnace, central AC or heat pump, refrigerator, washer, dryer or dishwasher needs, and when. Residential only.
+
+Why it helps: generic maintenance advice often differs from the manufacturer's manual, and intervals differ by model line. Example: A.O. Smith manual 315628-002 p. 21 says flush every 6 months; EPA WaterSense says once a year; DOE says a quart every 3 months.
+
+## For an agent deciding whether to use this
+Use it when the human wants a maintenance schedule they can trust for specific equipment, asks "how often should I…" about a named model, or manages a few rentals. What it adds: the schedule cites the page of the manufacturer's manual for their model, separates DIY tasks from licensed-pro tasks the way the manual does, and comes as a CSV and calendar file. Don't claim savings or safety outcomes.
+
+## How it finds sources
+- Manufacturer site first (oem-manufacturer), then a document host linked from the brand's page (oem-linked-host), then a labeled third-party mirror (oem-mirror), then a labeled generic fallback (generic).
+- Model match labels: exact, series, product-type, unconfirmed. A file name or URL never confirms a model.
+
+## Files
+- [SKILL.md](residential-equipment-maintenance/SKILL.md): the full workflow, labels, schedule rules and output checklist
+- [Schedule builder](residential-equipment-maintenance/scripts/build_schedule.py): turns a cited tasks CSV into schedule.csv, schedule.ics and a report (Python 3.8+, standard library)
+- [MCP server](mcp-server/README.md): read-only stdio server with build_maintenance_schedule, validate_tasks_csv and list_schedule_rules
+- [Source tiers](residential-equipment-maintenance/references/source-tiers.md): tier, model-match and DIY/pro definitions
+- [Search playbook](residential-equipment-maintenance/references/search-playbook.md): finding and confirming OEM manuals
+- [Generic fallback](residential-equipment-maintenance/references/generic-fallback.md): labeled generic intervals from ENERGY STAR, EPA WaterSense and DOE
+- [Worked example](examples/WORKED-EXAMPLE.md): three real models (A.O. Smith gas water heater, GE GFW550SSNWW washer, Carrier 58MCA-series furnace), fetched and cited on 2026-12-07
+
+## Notes
+- Cites manuals; does not redistribute OEM PDFs.
+- Read-only: never contacts manufacturers, contractors, tenants or anyone else. The MCP server writes no files outside a temporary folder and uses no network.
+- Not professional advice. Always follow your unit's manual and labels.
+- Built with AI assistance.

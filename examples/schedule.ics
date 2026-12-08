@@ -1,0 +1,730 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ProGoals//residential-equipment-maintenance//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Worked example: home equipment 2027
+BEGIN:VEVENT
+UID:FUR-1-1-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nstarts at
+  window start (no install/anchor date given)\nAlways follow your unit's ma
+ nual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WH-1-2-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Drain and flush tank to remove sediment - A.O. Smith (mode
+ l not given\; product-type manual)
+DESCRIPTION:Equipment: Residential gas tank water heater A.O. Smith (model 
+ not given\; product-type manual)\nInterval: It is recommended that the tan
+ k be drained and flushed every 6 months\nWho: DIY-OK\nSource: oem-manufact
+ urer (model match: product-type)\nCitation: 315628-002 p.21\nURL: https://
+ assets.aosmith.com/damroot/Original/10004/315628.pdf\nChecked: 2026-12-07\
+ nstarts at window start (no install/anchor date given)\nAlways follow your
+  unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WH-1-3-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Manually operate temperature-pressure relief valve - A.O. 
+ Smith (model not given\; product-type manual)
+DESCRIPTION:Equipment: Residential gas tank water heater A.O. Smith (model 
+ not given\; product-type manual)\nInterval: At least once a year\nWho: DIY
+ -OK\nSource: oem-manufacturer (model match: product-type)\nCitation: 31562
+ 8-002 p.20\nURL: https://assets.aosmith.com/damroot/Original/10004/315628.
+ pdf\nChecked: 2026-12-07\nstarts at window start (no install/anchor date g
+ iven)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WH-1-4-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Visual inspection of main burner and pilot burner - A.O. S
+ mith (model not given\; product-type manual)
+DESCRIPTION:Equipment: Residential gas tank water heater A.O. Smith (model 
+ not given\; product-type manual)\nInterval: At least once a year\nWho: DIY
+ -OK\nSource: oem-manufacturer (model match: product-type)\nCitation: 31562
+ 8-002 p.19\nURL: https://assets.aosmith.com/damroot/Original/10004/315628.
+ pdf\nChecked: 2026-12-07\nstarts at window start (no install/anchor date g
+ iven)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WH-1-5-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Visual inspection of venting system - A.O. Smith (model no
+ t given\; product-type manual)
+DESCRIPTION:Equipment: Residential gas tank water heater A.O. Smith (model 
+ not given\; product-type manual)\nInterval: At least once a year\nWho: DIY
+ -OK\nSource: oem-manufacturer (model match: product-type)\nCitation: 31562
+ 8-002 p.19\nURL: https://assets.aosmith.com/damroot/Original/10004/315628.
+ pdf\nChecked: 2026-12-07\nstarts at window start (no install/anchor date g
+ iven)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-6-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nstarts at window start (no install/anchor date given)\nAlways f
+ ollow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-7-20270101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nstarts at window start (no 
+ install/anchor date given)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-8-20270122@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-9-20270201@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-10-20270201@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-11-20270212@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-12-20270301@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-13-20270301@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-14-20270305@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-15-20270326@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-16-20270401@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[DIY-OK] Replace disposable media filter - Carrier 58MCA (series)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: At least once a year\; check or replace before each heatin
+ g and cooling season\nWho: DIY-OK\nSource: oem-mirror (model match: series
+ )\nCitation: OM58-114 p.7\nURL: https://www.shareddocs.com/hvac/docs/1009/
+ Public/08/OM58-114.pdf\nChecked: 2026-12-07\nseasonal planning date (1st o
+ f season's first month)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-17-20270401@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-18-20270401@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-19-20270416@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-20-20270501@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-21-20270501@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-22-20270507@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-23-20270528@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-24-20270601@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-25-20270601@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-26-20270618@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WH-1-27-20270701@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[DIY-OK] Drain and flush tank to remove sediment - A.O. Smith (mode
+ l not given\; product-type manual)
+DESCRIPTION:Equipment: Residential gas tank water heater A.O. Smith (model 
+ not given\; product-type manual)\nInterval: It is recommended that the tan
+ k be drained and flushed every 6 months\nWho: DIY-OK\nSource: oem-manufact
+ urer (model match: product-type)\nCitation: 315628-002 p.21\nURL: https://
+ assets.aosmith.com/damroot/Original/10004/315628.pdf\nChecked: 2026-12-07\
+ nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-28-20270701@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-29-20270701@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-30-20270709@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-31-20270730@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-32-20270801@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-33-20270801@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-34-20270820@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-35-20270901@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-36-20270901@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-37-20270910@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-38-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-39-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[Licensed pro] Clean condensate removal system - Carrier 58MCA (ser
+ ies)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Annually by a qualified service agency\nWho: Licensed pro\
+ nSource: oem-mirror (model match: series)\nCitation: OM58-114 p.10\nURL: h
+ ttps://www.shareddocs.com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 
+ 2026-12-07\nseasonal planning date (1st of season's first month)\nAlways f
+ ollow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-40-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[Licensed pro] Professional check-up - Carrier 58MCA (series)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Annually by a trained service specialist\nWho: Licensed pr
+ o\nSource: oem-mirror (model match: series)\nCitation: OM58-114 p.10\nURL:
+  https://www.shareddocs.com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked
+ : 2026-12-07\nseasonal planning date (1st of season's first month)\nAlways
+  follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-41-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[DIY-OK] Replace disposable media filter - Carrier 58MCA (series)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: At least once a year\; check or replace before each heatin
+ g and cooling season\nWho: DIY-OK\nSource: oem-mirror (model match: series
+ )\nCitation: OM58-114 p.7\nURL: https://www.shareddocs.com/hvac/docs/1009/
+ Public/08/OM58-114.pdf\nChecked: 2026-12-07\nseasonal planning date (1st o
+ f season's first month)\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-42-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-43-20271001@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-44-20271022@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-45-20271101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-46-20271101@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-47-20271112@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-48-20271201@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:[DIY-OK] Clean dispenser drawer area - GE GFW550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: Once or 
+ twice a month\nWho: DIY-OK\nSource: oem-linked-host (model match: exact)\n
+ Citation: 49-3000368 Rev 4 p.21\nURL: https://images.salsify.com/image/upl
+ oad/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf\nChecked: 2
+ 026-12-07\nAlways follow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WSH-1-49-20271201@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:[DIY-OK] Run Self Clean cycle with bleach or washer cleaner - GE GF
+ W550SSNWW
+DESCRIPTION:Equipment: Front-load washer GE GFW550SSNWW\nInterval: At a min
+ imum once per month or about every 40 wash cycles\nWho: DIY-OK\nSource: oe
+ m-linked-host (model match: exact)\nCitation: 49-3000368 Rev 4 p.20\nURL: 
+ https://images.salsify.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5
+ bad0ae62d24f2166ec55.pdf\nChecked: 2026-12-07\nAlways follow your unit's m
+ anual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-50-20271203@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:FUR-1-51-20271224@progoals-maintenance
+DTSTAMP:20261207T223141Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:[DIY-OK] Check air filter and clean if necessary - Carrier 58MCA (s
+ eries)
+DESCRIPTION:Equipment: Multipoise condensing gas furnace Carrier 58MCA (ser
+ ies)\nInterval: Check every 3 or 4 weeks\nWho: DIY-OK\nSource: oem-mirror 
+ (model match: series)\nCitation: OM58-114 p.7\nURL: https://www.shareddocs
+ .com/hvac/docs/1009/Public/08/OM58-114.pdf\nChecked: 2026-12-07\nAlways fo
+ llow your unit's manual and labels.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
